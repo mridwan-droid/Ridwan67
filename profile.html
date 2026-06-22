@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaturan Akun</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { background: #f8fafc; color: #1e293b; }
+        nav { background: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-weight: 700; font-size: 20px; color: #0066cc; }
+        .menu a { text-decoration: none; color: #64748b; margin-left: 20px; font-weight: 500; }
+        .menu a:hover, .menu a.active { color: #0066cc; }
+        .logout-btn { color: #ef4444 !important; }
+        .container { max-width: 600px; margin: 50px auto; padding: 0 20px; }
+        .settings-card { background: white; padding: 40px; border-radius: 20px; border: 1px solid #e2e8f0; }
+        .form-group { text-align: left; margin-bottom: 20px; }
+        label { display: block; font-size: 14px; font-weight: 500; color: #334155; margin-bottom: 8px; }
+        .input-box { display: flex; align-items: center; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background: #fff; }
+        .input-box i { padding: 14px 16px; color: #64748b; font-size: 14px; width: 46px; text-align: center; }
+        .input-box input, .input-box select { border: none; outline: none; padding: 14px 16px 14px 0; width: 100%; font-size: 14px; color: #334155; }
+        .btn-save { background: #0066cc; color: white; border: none; width: 100%; padding: 14px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">MyDashboard</div>
+        <div class="menu">
+            <a href="dashboard.html">Beranda</a>
+            <a href="profile.html" class="active">Pengaturan</a>
+            <a href="index.html" class="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Keluar</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="settings-card">
+            <h2>Pengaturan Akun</h2>
+            <p style="color: #64748b; margin-bottom: 20px;">Ubah data profil Anda.</p>
+            <form action="#" onsubmit="alert('Perubahan berhasil disimpan!'); return false;">
+                <div class="form-group">
+                    <label>Nama Lengkap</label>
+                    <div class="input-box">
+                        <i class="fa-regular fa-user"></i>
+                        <!-- Nama sudah diganti jadi Ridwan -->
+                        <input type="text" value="Ridwan" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Bahasa</label>
+                    <div class="input-box">
+                        <i class="fa-solid fa-globe"></i>
+                        <select><option>Bahasa Indonesia</option><option>English</option></select>
+                    </div>
+                </div>
+                <button type="submit" class="btn-save">Simpan</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

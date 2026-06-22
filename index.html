@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Datang - Masuk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { background: linear-gradient(180deg, #eef5fc 0%, #dbe9f9 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+        
+        .card { background: white; width: 100%; max-width: 400px; padding: 40px 30px; border-radius: 24px; box-shadow: 0 10px 30px rgba(163, 191, 221, 0.4); text-align: center; }
+        h2 { font-size: 28px; font-weight: 700; color: #1e293b; margin-bottom: 8px; }
+        .subtitle { font-size: 15px; color: #64748b; margin-bottom: 32px; }
+        
+        .form-group { text-align: left; margin-bottom: 20px; }
+        label { display: block; font-size: 14px; font-weight: 500; color: #334155; margin-bottom: 8px; }
+        
+        .input-box { display: flex; align-items: center; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; transition: 0.3s; background: #fff; }
+        .input-box:focus-within { border-color: #0066cc; box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.15); }
+        .input-box i { padding: 14px 16px; color: #64748b; background: #fafafa; border-right: 1px solid #e2e8f0; font-size: 14px; width: 46px; text-align: center; }
+        .input-box input { border: none; outline: none; padding: 14px 16px; width: 100%; font-size: 14px; color: #334155; }
+        .input-box input::placeholder { color: #94a3b8; }
+        
+        .flex-row { display: flex; justify-content: space-between; align-items: center; font-size: 14px; margin-bottom: 32px; }
+        .checkbox-label { display: flex; align-items: center; color: #334155; cursor: pointer; }
+        .checkbox-label input { margin-right: 8px; accent-color: #0066cc; }
+        .link { color: #1e293b; text-decoration: none; font-weight: 500; }
+        .link:hover { text-decoration: underline; }
+        
+        .btn { background: #0066cc; color: white; border: none; width: 100%; padding: 14px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: 0.2s; }
+        .btn:hover { background: #0052a3; }
+        
+        .footer-text { margin-top: 24px; font-size: 14px; color: #64748b; }
+        .footer-text a { color: #1e293b; font-weight: 600; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Selamat Datang</h2>
+        <p class="subtitle">Silakan masuk ke akun Anda</p>
+                 <form onsubmit="return false;">
+            <div class="form-group">
+                <label>Username</label>
+                <div class="input-box">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" placeholder="Masukkan username" required>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Password</label>
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Masukkan password" required>
+                </div>
+            </div>
+            
+            <div class="flex-row">
+                <label class="checkbox-label"><input type="checkbox"> Ingat saya</label>
+                <a href="forgot.html" class="link">Lupa password?</a>
+            </div>
+            
+            <button type="button" class="btn" onclick="window.location.href='dashboard.html';">Masuk</button>
+        </form>
+
+        <p class="footer-text">Belum punya akun? <a href="register.html">Buat akun</a></p>
+    </div>
+
+</body>
+</html>
